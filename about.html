@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about TheNomadBudget.com and why we built the most accurate budget calculator for digital nomads. Discover our mission to help remote workers plan their adventures.">
+    <meta name="keywords" content="about nomad budget, digital nomad calculator, remote work budget, nomad financial planning">
+    <title>About Us | TheNomadBudget.com</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-mint min-h-screen">
+    <!-- Header with Logo and Navigation -->
+    <header class="bg-white shadow-md border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <a href="index.html" class="flex items-center space-x-3">
+                        <!-- Logo SVG -->
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="#0d9488" opacity="0.1"/>
+                            <path d="M20 8C13.373 8 8 13.373 8 20C8 26.627 13.373 32 20 32C26.627 32 32 26.627 32 20C32 13.373 26.627 8 20 8Z" stroke="#0d9488" stroke-width="2"/>
+                            <path d="M20 12L20 20M20 20L25 25M20 20L15 25" stroke="#0d9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="20" cy="20" r="2" fill="#0d9488"/>
+                        </svg>
+                        <h1 class="text-2xl md:text-3xl font-bold text-[#0f172a]">
+                            TheNomadBudget
+                        </h1>
+                    </a>
+                </div>
+                <nav class="hidden md:flex items-center space-x-6">
+                    <a href="index.html" class="text-sm font-medium text-[#0d9488] font-semibold bg-teal-50 px-4 py-2 rounded-lg">Back to Calculator</a>
+                    <a href="nomad-insurance.html" class="text-sm font-medium text-slate-700 hover:text-[#0d9488] transition-colors">Insurance</a>
+                    <a href="nomad-banking.html" class="text-sm font-medium text-slate-700 hover:text-[#0d9488] transition-colors">Banking</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-4 py-12">
+        <!-- Hero Section -->
+        <div class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-[#0f172a] mb-4">
+                Behind the Budget: Why We Built This
+            </h1>
+        </div>
+
+        <!-- About Content -->
+        <div class="bg-white rounded-xl shadow-lg p-6 md:p-8 mb-8 border border-slate-200">
+            <div class="prose prose-slate max-w-none text-slate-700 leading-relaxed">
+                <p class="text-lg mb-6">
+                    Welcome to thenomadbudget.com. We believe that the dream of working from a beach in Bali or a cafe in Lisbon shouldn't be ruined by a surprise $500 credit card fee or a visa bill you didn't see coming.
+                </p>
+                
+                <p class="mb-6">
+                    Our founder spent years navigating the "hidden taxes" of nomad life—from the 3% bank conversion losses to the 20% Airbnb premium. We realized that standard cost-of-living sites only tell half the story. They show you local prices, but they don't show you Nomad Prices.
+                </p>
+                
+                <div class="bg-teal-50 border-l-4 border-[#0d9488] p-6 my-8 rounded-r-lg">
+                    <h2 class="text-2xl font-bold text-[#0f172a] mb-4">Our Mission</h2>
+                    <p class="text-slate-700">
+                        To provide the most accurate, real-time financial data for the modern remote worker. We model our data on 2026 inflation rates, current visa regulations, and actual crowdsourced nomad spending to ensure your "Freedom Fund" is always enough to keep you moving.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Meet the Founder -->
+        <div class="bg-white rounded-xl shadow-lg p-6 md:p-8 mb-8 border border-slate-200">
+            <h2 class="text-2xl font-bold text-[#0f172a] mb-6 text-center">Meet the Founder</h2>
+            <div class="flex flex-col md:flex-row items-center md:items-start gap-6">
+                <div class="flex-shrink-0">
+                    <div class="w-32 h-32 rounded-full bg-gradient-to-br from-[#0d9488] to-[#0f766e] flex items-center justify-center border-4 border-white shadow-lg">
+                        <svg class="w-16 h-16 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="flex-1 text-center md:text-left">
+                    <h3 class="text-xl font-bold text-[#0f172a] mb-2">Digital Nomad & Budget Expert</h3>
+                    <p class="text-slate-700 leading-relaxed">
+                        After years of traveling across 30+ countries while working remotely, our founder experienced firsthand the financial surprises that can derail a nomad adventure. From unexpected visa fees to hidden bank charges, the "nomad tax" adds up quickly. This calculator was built to help fellow remote workers avoid those surprises and plan their freedom with confidence.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="text-center">
+            <a href="index.html" class="inline-block bg-[#0d9488] hover:bg-[#0f766e] text-white font-semibold py-3 px-8 rounded-lg transition-colors text-lg">
+                Start Calculating Your Budget →
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#0f172a] text-slate-300 py-8 mt-12">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-6 mb-6">
+                <div>
+                    <h3 class="text-white font-semibold mb-3">Site Map</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="hover:text-[#0d9488] transition-colors">Budget Calculator</a></li>
+                        <li><a href="nomad-insurance.html" class="hover:text-[#0d9488] transition-colors">Insurance</a></li>
+                        <li><a href="nomad-banking.html" class="hover:text-[#0d9488] transition-colors">Banking</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-3">Legal</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="about.html" class="hover:text-[#0d9488] transition-colors">About Us</a></li>
+                        <li><a href="privacy.html" class="hover:text-[#0d9488] transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-3">Contact</h3>
+                    <p class="text-sm text-slate-400">Questions? Reach out via our contact form.</p>
+                </div>
+            </div>
+            <div class="border-t border-slate-700 pt-4 text-center">
+                <p class="text-sm mb-2">
+                    © 2026 TheNomadBudget.com | Calculate your true nomad costs
+                </p>
+                <p class="text-xs text-slate-400">
+                    Pricing data modeled from 2026 Nomad Index and crowdsourced averages.
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
